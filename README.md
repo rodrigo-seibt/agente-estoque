@@ -190,11 +190,11 @@ A URL do webhook é privada e não está no repositório.
 
 **n8n:** prints da execução do workflow (um caso ALERTA e um NORMAL): 
 
-![Workflow no n8n](evidencias/n8n/n8n_workflow.png)
-![Execução com ALERTA](evidencias/n8n/n8n_alerta.png)
-![Execução com NORMAL](evidencias/n8n/n8n_normal.png)
-![Resposta no terminal com ALERTA](evidencias/n8n/terminal_alerta.png)
-![Resposta no terminal com NORMAL](evidencias/n8n/terminal_normal.png)
+![Workflow no n8n](evidencias/n8n/n8n_workflow.PNG)
+![Execução com ALERTA](evidencias/n8n/n8n_alerta.PNG)
+![Execução com NORMAL](evidencias/n8n/n8n_normal.PNG)
+![Resposta no terminal com ALERTA](evidencias/n8n/terminal_alerta.PNG)
+![Resposta no terminal com NORMAL](evidencias/n8n/terminal_normal.PNG)
 
 ## 8. Confiabilidade, segurança e supervisão
 
