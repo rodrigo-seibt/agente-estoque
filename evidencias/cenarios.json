@@ -1,0 +1,79 @@
+[
+  {
+    "cenario": 1,
+    "entrada": "Como está o estoque do PRD-001?",
+    "aprovado": true,
+    "duracao_s": 14.2,
+    "estado_final": {
+      "pergunta": "Como está o estoque do PRD-001?",
+      "intencao": "consulta_produto",
+      "codigo_produto": "PRD-001",
+      "resultado_api": {
+        "ok": true,
+        "produto": {
+          "codigo": "PRD-001",
+          "nome": "Mouse sem fio",
+          "categoria": "Periféricos",
+          "quantidade_atual": 5,
+          "estoque_minimo": 10,
+          "unidade": "un"
+        }
+      },
+      "analise": {
+        "situacao": "baixo",
+        "quantidade_atual": 5,
+        "estoque_minimo": 10,
+        "diferenca": -5,
+        "exige_atencao": true
+      },
+      "resposta": "O estoque do produto Mouse sem fio (PRD-001) encontra-se atualmente em situação baixa, com 5 un disponíveis, ficando abaixo do estoque mínimo estabelecido de 10 un. Como a situação é classificada como baixa, esta condição exige atenção da equipe. Sugere-se verificar a reposição do item para normalizar os níveis de estoque.\n\nDados da API: PRD-001 | Mouse sem fio | quantidade_atual=5 un | estoque_minimo=10 | situação=baixo",
+      "caminho": [
+        "interpretar",
+        "consultar_api",
+        "analisar",
+        "redigir_resposta"
+      ]
+    },
+    "erro": null
+  },
+  {
+    "cenario": 2,
+    "entrada": "Como está o estoque do PRD-999?",
+    "aprovado": true,
+    "duracao_s": 2.6,
+    "estado_final": {
+      "pergunta": "Como está o estoque do PRD-999?",
+      "intencao": "consulta_produto",
+      "codigo_produto": "PRD-999",
+      "resultado_api": {
+        "ok": false,
+        "erro": "produto_nao_encontrado",
+        "mensagem": "Produto não encontrado."
+      },
+      "resposta": "Não encontrei o produto PRD-999 na API de estoque. Confira o código e tente de novo.",
+      "caminho": [
+        "interpretar",
+        "consultar_api",
+        "tratar_erro"
+      ]
+    },
+    "erro": null
+  },
+  {
+    "cenario": 3,
+    "entrada": "O que é estoque mínimo?",
+    "aprovado": true,
+    "duracao_s": 3.5,
+    "estado_final": {
+      "pergunta": "O que é estoque mínimo?",
+      "intencao": "conceitual",
+      "codigo_produto": null,
+      "resposta": "O estoque mínimo, também conhecido como estoque de segurança, é a quantidade de reserva que uma empresa mantém para evitar a falta de produtos. Ele serve como uma proteção contra imprevistos, como atrasos de fornecedores ou picos inesperados na demanda dos clientes. Dessa forma, esse nível mínimo garante que as operações continuem funcionando sem interrupções até que um novo pedido seja entregue. É um conceito fundamental para manter o equilíbrio financeiro e a eficiência logística de qualquer negócio. Se fizer sentido, você pode informar um código PRD-XXX para consultar a situação de estoque daquele produto.",
+      "caminho": [
+        "interpretar",
+        "responder_conceitual"
+      ]
+    },
+    "erro": null
+  }
+]
