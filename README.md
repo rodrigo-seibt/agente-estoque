@@ -2,11 +2,7 @@
 
 Projeto avaliativo do curso **Aperfeiçoamento em Agentes de IA** (SCTEC C1). Um agente construído com Python, LangGraph e um LLM (Gemini) que responde perguntas sobre a situação do estoque de produtos, consultando uma API simulada, e que aciona uma automação no n8n.
 
-## Integrantes
-
-| Nome | Contribuição |
-|---|---|
-| <nome> | <o que fez> |
+**Autor:** Rodrigo Seibt (projeto individual)
 
 ## 1. Problema e objetivo
 
@@ -79,8 +75,8 @@ python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 **2. Este projeto:**
 
 ```bash
-git clone <URL deste repositório>
-cd <pasta do repositório>
+git clone https://github.com/rodrigo-seibt/agente-estoque
+cd Agentes-Estoque-Senai
 git checkout main
 python -m venv .venv
 # ativar o ambiente (mesmos comandos acima)
@@ -192,7 +188,13 @@ A URL do webhook é privada e não está no repositório.
 | 2 | "Como está o estoque do PRD-999?" | Produto inexistente tratado, sem dados inventados | Caminho `interpretar -> consultar_api -> tratar_erro`; erro `produto_nao_encontrado`; APROVADO | `evidencias/cenarios.md` |
 | 3 | "O que é estoque mínimo?" | Resposta conceitual **sem** consultar a API | Caminho `interpretar -> responder_conceitual`; APROVADO | `evidencias/cenarios.md` |
 
-**n8n:** prints da execução do workflow (um caso ALERTA e um NORMAL): <caminho dos prints, se forem adicionados ao repositório>.
+**n8n:** prints da execução do workflow (um caso ALERTA e um NORMAL): 
+
+![Workflow no n8n](evidencias/n8n/n8n_workflow.png)
+![Execução com ALERTA](evidencias/n8n/n8n_alerta.png)
+![Execução com NORMAL](evidencias/n8n/n8n_normal.png)
+![Resposta no terminal com ALERTA](evidencias/n8n/terminal_alerta.png)
+![Resposta no terminal com NORMAL](evidencias/n8n/terminal_normal.png)
 
 ## 8. Confiabilidade, segurança e supervisão
 
