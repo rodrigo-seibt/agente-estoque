@@ -2,7 +2,9 @@
 
 Projeto avaliativo do curso **Aperfeiçoamento em Agentes de IA** (SCTEC C1). Um agente construído com Python, LangGraph e um LLM (Gemini) que responde perguntas sobre a situação do estoque de produtos, consultando uma API simulada, e que aciona uma automação no n8n.
 
-**Autor:** Rodrigo Seibt (projeto individual)
+**Autor:** **Rodrigo Seibt** (projeto individual)
+
+[LinkedIn](https://www.linkedin.com/in/rodrigo-seibt01/)
 
 ## 1. Problema e objetivo
 
@@ -217,4 +219,4 @@ A URL do webhook é privada e não está no repositório.
 
 ## 10. Vídeo demonstrativo
 
-<link do vídeo>
+https://www.loom.com/share/b51ec2238bd247ba9b344fadbec87410
